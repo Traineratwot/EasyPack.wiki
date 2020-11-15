@@ -11,3 +11,8 @@ setup_options нужен что бы дать пользователю возм�
 ```php
 $options['input_name'] == "Привет мир"
 ```
+### особенности работы
+ - не адекватно работают JS-скрипты, единственный способ нормально использовать js это писать код в event-атрибутах Например:
+```html
+<input type="text" onclick="console.log(this.value)" name="input_name" value="Привет мир">
+```
