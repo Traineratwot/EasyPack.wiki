@@ -1,1 +1,13 @@
-1
+### зачем нужен setup_options?
+setup_options нужен что бы дать пользователю возможность влиять на ход установки компонента
+### Как работает setup_options ?
+`setup_options` - это фрагмент PHP кода похожий на `resolver` возвращающий HTML фрагмента с полями формы,
+данные из формы передаются в `resolver` в массиве `options`. Например:
+в `setup_options` 
+```html
+<input type="text" name="input_name" value="Привет мир">
+```
+в `resolver`
+```php
+$options['input_name'] == "Привет мир"
+```
