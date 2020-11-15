@@ -16,3 +16,5 @@ $options['input_name'] == "Привет мир"
 ```html
 <input type="text" onclick="console.log(this.value)" name="input_name" value="Привет мир">
 ```
+
+[полный список окружения](https://github.com/Traineratwot/EasyPack/wiki/setup_options---полный-список-окружения) _(может отличаться от вашего из-за других компонентов)_
