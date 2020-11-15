@@ -15,3 +15,4 @@ $object // объект класса modCategory_mysql из него мы и п�
 $object->xpdo // объект класса xPDO
 $options // массив с опциями, сюда попадают также значения из формы в setup_options
 ```
+[полный список окружения](https://github.com/Traineratwot/EasyPack/wiki/Resolver---полный-список-окружения) _(может отличаться от вашего из-за других компонентов)_
